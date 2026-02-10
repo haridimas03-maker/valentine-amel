@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine untuk Amel 💖</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      font-family: 'Segoe UI', sans-serif;
+      overflow: hidden;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      max-width: 320px;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 15px;
+      color: #444;
+    }
+
+    .buttons {
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 10px 18px;
+      border-radius: 20px;
+      border: none;
+      cursor: pointer;
+      font-size: 14px;
+      margin: 5px;
+    }
+
+    .iya {
+      background: #ff5c8d;
+      color: white;
+    }
+
+    .tidak {
+      position: absolute;
+      background: #ccc;
+    }
+
+    .music {
+      margin-top: 15px;
+      background: #ffd6e0;
+    }
+  </style>
+</head>
+<body>
+
+  <audio id="musik" loop>
+    <source src="romantis.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="card">
+    <h1>Hai Amel 💕</h1>
+    <p>
+      Aku bikin web kecil ini khusus buat kamu.  
+      Mungkin aku nggak jago ngomong romantis,  
+      tapi perasaanku ke kamu beneran 💗  
+      <br><br>
+      Mau nggak jadi Valentine aku? 🥺
+    </p>
+
+    <div class="buttons">
+      <button class="iya" onclick="iya()">Iya 💖</button>
+      <button class="tidak" id="tidak" onmouseover="kabur()">Tidak 🙃</button>
+    </div>
+
+    <button class="music" onclick="playMusic()">🎵 Putar Musik</button>
+  </div>
+
+  <script>
+    function iya() {
+      document.getElementById("musik").play();
+      alert("Yay! Makasih Amel 💖🥰");
+    }
+
+    function kabur() {
+      const btn = document.getElementById("tidak");
+      const x = Math.random() * (window.innerWidth - 100);
+      const y = Math.random() * (window.innerHeight - 50);
+      btn.style.left = x + "px";
+      btn.style.top = y + "px";
+    }
+
+    function playMusic() {
+      document.getElementById("musik").play();
+    }
+  </script>
+
+</body>
+</html>
